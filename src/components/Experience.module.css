@@ -1,0 +1,193 @@
+.experienceSection {
+  padding: 100px 8%;
+  position: relative;
+  z-index: 2;
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: var(--primary-color);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-family: var(--font-family-main);
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  position: relative;
+  display: inline-block;
+}
+
+.title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 4px;
+  background: var(--primary-gradient);
+  border-radius: 2px;
+}
+
+.timelineContainer {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+.timelineContainer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 30px;
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(to bottom, var(--primary-color), var(--secondary-color), transparent);
+}
+
+.timelineItem {
+  position: relative;
+  margin-bottom: 3rem;
+  padding-left: 70px;
+}
+
+.timelineItem:last-child {
+  margin-bottom: 0;
+}
+
+.timelineDot {
+  position: absolute;
+  top: 6px;
+  left: 17px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--bg-color);
+  border: 3px solid var(--primary-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+  box-shadow: 0 0 15px rgba(56, 189, 248, 0.4);
+  transition: all 0.3s ease;
+}
+
+.timelineDot svg {
+  color: var(--primary-color);
+}
+
+.timelineItem:hover .timelineDot {
+  border-color: var(--secondary-color);
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.6);
+  transform: scale(1.1);
+}
+
+.timelineItem:hover .timelineDot svg {
+  color: var(--secondary-color);
+}
+
+.experienceCard {
+  padding: 2.5rem;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-bottom: 1rem;
+}
+
+.jobTitle {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.company {
+  font-size: 1.05rem;
+  color: var(--primary-color);
+  font-weight: 500;
+}
+
+.dateRange {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  background: rgba(56, 189, 248, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  padding: 6px 14px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+}
+
+.dateRange svg {
+  color: var(--primary-color);
+}
+
+.responsibilitiesList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.responsibilityItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  font-size: 1.05rem;
+}
+
+.responsibilityItem svg {
+  flex-shrink: 0;
+  margin-top: 5px;
+  color: var(--accent-color);
+}
+
+.highlight {
+  color: var(--accent-color);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .experienceSection {
+    padding: 80px 5%;
+  }
+
+  .timelineContainer::before {
+    left: 20px;
+  }
+
+  .timelineDot {
+    left: 7px;
+    width: 26px;
+    height: 26px;
+  }
+
+  .timelineItem {
+    padding-left: 45px;
+  }
+
+  .experienceCard {
+    padding: 1.5rem;
+  }
+}
