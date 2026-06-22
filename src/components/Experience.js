@@ -56,7 +56,7 @@ export default function Experience() {
               </div>
               <span className={styles.dateRange}>
                 <Calendar size={14} />
-                April – May 2026
+                May 2026
               </span>
             </div>
 

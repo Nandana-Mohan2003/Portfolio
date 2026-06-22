@@ -36,7 +36,7 @@ export default function Projects() {
         "Used PPO (Proximal Policy Optimization) reinforcement learning.",
         "Trained and evaluated on historical market datasets.",
       ],
-      tags: ["Python", "PyTorch", "Reinforcement Learning", "Gymnasium"],
+      tags: ["Python", "Stable-Baselines3 (PPO)", "Gym", "Scikit-Learn", "Pandas", "NumPy", "YFinance"],
     },
     {
       title: "Automated Inventory Control with AI Insights",
@@ -46,7 +46,7 @@ export default function Projects() {
         "Real-time stock availability updates and automated alerts.",
         "Web platform for live inventory tracking and report generation.",
       ],
-      tags: ["React", "Python", "Django", "SQL", "AI Insights"],
+      tags: ["HTML", "CSS", "JavaScript", "Bootstrap", "Python", "Django", "SQL"],
     },
     {
       title: "ML Iris Classifier",

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { Mail, Phone, MapPin } from "lucide-react";
+import { Mail, ExternalLink } from "lucide-react";
 import styles from "./Contact.module.css";
 
 export default function Contact() {
@@ -37,40 +37,6 @@ export default function Contact() {
       <div className={styles.grid}>
         {/* Left Column - Contact Details & Socials */}
         <div className={styles.leftCol}>
-          <div className={`${styles.contactInfoCard} glass-card reveal-element`}>
-            <h3 className={styles.infoTitle}>Contact Details</h3>
-            <div className={styles.infoList}>
-              <a href="mailto:npmkeralam@gmail.com" className={styles.infoItemLink}>
-                <div className={styles.iconWrapper}>
-                  <Mail size={18} />
-                </div>
-                <div className={styles.infoDetails}>
-                  <h4>Email</h4>
-                  <p>npmkeralam@gmail.com</p>
-                </div>
-              </a>
-
-              <a href="tel:+918281792829" className={styles.infoItemLink}>
-                <div className={styles.iconWrapper}>
-                  <Phone size={18} />
-                </div>
-                <div className={styles.infoDetails}>
-                  <h4>Phone</h4>
-                  <p>+91 8281792829</p>
-                </div>
-              </a>
-
-              <div className={styles.infoItem}>
-                <div className={styles.iconWrapper}>
-                  <MapPin size={18} />
-                </div>
-                <div className={styles.infoDetails}>
-                  <h4>Location</h4>
-                  <p>Kulappully, Kerala</p>
-                </div>
-              </div>
-            </div>
-          </div>
 
           <div className={`${styles.socialCard} glass-card reveal-element`}>
             <h3 className={styles.socialTitle}>Connect with me</h3>
@@ -117,16 +83,6 @@ export default function Contact() {
           </div>
         </div>
 
-        {/* Right Column - Illustration Image */}
-        <div className={`${styles.rightCol} reveal-element`}>
-          <div className={styles.imageCard}>
-            <img
-              src="/contact-illustration.png"
-              alt="Developer working at a desk illustration"
-              className={styles.contactImage}
-            />
-          </div>
-        </div>
       </div>
     </section>
   );

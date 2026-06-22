@@ -56,6 +56,10 @@ export default function Certifications() {
       title: "Research Paper Publication",
       issuer: "IJNRD",
     },
+    {
+      title: "Full Stack Development: Software Testing",
+      issuer: "Infosys Springboard",
+    },
   ];
 
   return (
