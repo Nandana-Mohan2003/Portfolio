@@ -189,10 +189,10 @@ export default function Hero() {
             <a href="#contact" className="btn-primary" onClick={handleScrollToContact}>
               Get In Touch <ArrowRight size={18} />
             </a>
-            <a href="/Nandana_P_Resume.png" className="btn-secondary" target="_blank" rel="noopener noreferrer">
+            <a href="/Nandana_P_Resume.pdf" className="btn-secondary" target="_blank" rel="noopener noreferrer">
               View CV <ExternalLink size={18} />
             </a>
-            <a href="/Nandana_P_Resume.png" className="btn-secondary" download="Nandana_P_Resume.png">
+            <a href="/Nandana_P_Resume.pdf" className="btn-secondary" download="Nandana_P_Resume.pdf">
               Download CV <Download size={18} />
             </a>
           </div>
